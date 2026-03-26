@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-voicemail-drop",
+    "description": "VICIdial Voicemail Drop Configuration and Compliance Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "voicemail",
+        "drop"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-voicemail-drop/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialVoicemailDrop\\": "src/"
+        }
+    }
+}
